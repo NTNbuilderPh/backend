@@ -1,5 +1,6 @@
 <?php
 
+<<<<<<< HEAD
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
@@ -99,3 +100,15 @@ class AuthController extends Controller
         ]);
     }
 }
+=======
+namespace App\Http\Controllers\Api\AuthController;
+
+Route::post('/login' , [AuthController::class, 'login']);
+
+Route::get('/token-test' , function(){
+    $user = \App\Models\User::first();
+    return $user->createToken('test')->plainTextToken;
+})
+
+Route::post('/login' , [AuthController::class , 'login']);
+>>>>>>> 0cc900adc7c1e4674913685c9fad351822ffbbfd

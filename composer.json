@@ -11,7 +11,11 @@
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0",
+<<<<<<< HEAD
         "laravel/sanctum": "^4.3",
+=======
+        "laravel/sanctum": "*",
+>>>>>>> 0cc900adc7c1e4674913685c9fad351822ffbbfd
         "laravel/tinker": "^2.10.1"
     },
     "require-dev": {

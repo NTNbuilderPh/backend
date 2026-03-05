@@ -1,6 +1,10 @@
 {
     "agents": [
+<<<<<<< HEAD
         "claude_code"
+=======
+        "gemini"
+>>>>>>> 0cc900adc7c1e4674913685c9fad351822ffbbfd
     ],
     "guidelines": true,
     "herd_mcp": false,

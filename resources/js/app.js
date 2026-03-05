@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /**
  * ============================================================
  * GADO_IT15_ENROLLMENT_SYSTEM
@@ -112,3 +113,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     console.log('🏫 UM Academic Portal loaded — GADO_IT15_ENROLLMENT_SYSTEM');
 });
+=======
+import './bootstrap';
+>>>>>>> 0cc900adc7c1e4674913685c9fad351822ffbbfd
